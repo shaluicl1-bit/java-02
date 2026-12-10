@@ -33,5 +33,40 @@
       "dorsal": "11",
       "posicion": "Delantero",
       "estado": "habilitado"
+   },
+   {
+      "nombre": "Kevin Andrade",
+      "cedula": "1700000006",
+      "dorsal": "2",
+      "posicion": "Defensa",
+      "estado": "habilitado"
+   },
+   {
+      "nombre": "Bryan Castillo",
+      "cedula": "1700000007",
+      "dorsal": "3",
+      "posicion": "Defensa",
+      "estado": "habilitado"
+   },
+   {
+      "nombre": "Jefferson Mina",
+      "cedula": "1700000008",
+      "dorsal": "6",
+      "posicion": "Mediocampista",
+      "estado": "habilitado"
+   },
+   {
+      "nombre": "Sebastian Ortiz",
+      "cedula": "1700000009",
+      "dorsal": "7",
+      "posicion": "Mediocampista",
+      "estado": "suspendido"
+   },
+   {
+      "nombre": "Anthony Quiroz",
+      "cedula": "1700000010",
+      "dorsal": "10",
+      "posicion": "Delantero",
+      "estado": "habilitado"
    }
 ]
