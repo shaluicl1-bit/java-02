@@ -1,0 +1,4 @@
+1712345678;Delantero;Activo
+1723454765;Defensa;Suspendido
+0543657865;Arquero;Activo
+1725654456;Defensa;Activo
