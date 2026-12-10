@@ -1,0 +1,37 @@
+[
+   {
+      "nombre": "Carlos Perez",
+      "cedula": "1700000001",
+      "dorsal": "1",
+      "posicion": "Arquero",
+      "estado": "habilitado"
+   },
+   {
+      "nombre": "Andres Vera",
+      "cedula": "1700000002",
+      "dorsal": "4",
+      "posicion": "Defensa",
+      "estado": "suspendido"
+   },
+   {
+      "nombre": "Mateo Ruiz",
+      "cedula": "1700000003",
+      "dorsal": "8",
+      "posicion": "Mediocampista",
+      "estado": "habilitado"
+   },
+   {
+      "nombre": "Luis Mora",
+      "cedula": "1700000004",
+      "dorsal": "9",
+      "posicion": "Delantero",
+      "estado": "habilitado"
+   },
+   {
+      "nombre": "Diego Cevallos",
+      "cedula": "1700000005",
+      "dorsal": "11",
+      "posicion": "Delantero",
+      "estado": "habilitado"
+   }
+]
