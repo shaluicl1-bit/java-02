@@ -1,0 +1,72 @@
+[
+   {
+      "nombre": "Carlos Perez",
+      "cedula": "1700000001",
+      "dorsal": "1",
+      "posicion": "Arquero",
+      "estado": "habilitado"
+   },
+   {
+      "nombre": "Andres Vera",
+      "cedula": "1700000002",
+      "dorsal": "4",
+      "posicion": "Defensa",
+      "estado": "suspendido"
+   },
+   {
+      "nombre": "Mateo Ruiz",
+      "cedula": "1700000003",
+      "dorsal": "8",
+      "posicion": "Mediocampista",
+      "estado": "habilitado"
+   },
+   {
+      "nombre": "Luis Mora",
+      "cedula": "1700000004",
+      "dorsal": "9",
+      "posicion": "Delantero",
+      "estado": "habilitado"
+   },
+   {
+      "nombre": "Diego Cevallos",
+      "cedula": "1700000005",
+      "dorsal": "11",
+      "posicion": "Delantero",
+      "estado": "habilitado"
+   },
+   {
+      "nombre": "Kevin Andrade",
+      "cedula": "1700000006",
+      "dorsal": "2",
+      "posicion": "Defensa",
+      "estado": "habilitado"
+   },
+   {
+      "nombre": "Bryan Castillo",
+      "cedula": "1700000007",
+      "dorsal": "3",
+      "posicion": "Defensa",
+      "estado": "habilitado"
+   },
+   {
+      "nombre": "Jefferson Mina",
+      "cedula": "1700000008",
+      "dorsal": "6",
+      "posicion": "Mediocampista",
+      "estado": "habilitado"
+   },
+   {
+      "nombre": "Sebastian Ortiz",
+      "cedula": "1700000009",
+      "dorsal": "7",
+      "posicion": "Mediocampista",
+      "estado": "suspendido"
+   },
+   {
+      "nombre": "Anthony Quiroz",
+      "cedula": "1700000010",
+      "dorsal": "10",
+      "posicion": "Delantero",
+      "estado": "habilitado"
+   }
+]
